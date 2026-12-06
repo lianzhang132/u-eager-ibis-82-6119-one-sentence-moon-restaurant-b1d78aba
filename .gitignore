@@ -1,0 +1,9 @@
+# Dependencies and build output — this entry has none, but keep the tree clean.
+node_modules/
+dist/
+build/
+output/
+
+# Editor and OS clutter.
+.DS_Store
+*.log
